@@ -15,7 +15,7 @@
 
 ## About Me
 
-Software engineer holding **AZ-204**, **AZ-900** and **CCNA** certifications, completing my Advanced Diploma in **Computer Systems Engineering** in 2026. I build full-stack applications, deploy them on Azure with containers and CI/CD pipelines, and work with embedded hardware at the edge.
+Software engineer holding **AZ-204**, **AZ-900** and **CCNA** certifications. I build full-stack applications, deploy them on Azure with containers and CI/CD pipelines, and work with embedded hardware at the edge.
 
 At **Scaw Metals Group**, I built and deployed an industrial IoT telemetry platform monitoring 500+ production assets (ESP32, MQTT, REST APIs, MariaDB). I also co-founded **AuraRent**, a live PropTech SaaS platform processing real tenant payments through Paystack, where I own the cloud architecture and deployment.
 
